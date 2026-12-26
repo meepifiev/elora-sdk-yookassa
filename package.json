@@ -1,0 +1,22 @@
+{
+  "name": "com.elora.sdk.yookassa",
+  "displayName": "Elora SDK YooKassa",
+  "version": "0.0.1",
+  "unity": "2021.3",
+  "description": "YooKassa payments for Elora SDK: in-app purchases through the Elora payments server, behind the usual EloraSDK.Payments API.",
+  "author": {
+    "name": "Elora Entertainment",
+    "url": "https://github.com/meepifiev/elora-sdk-yookassa"
+  },
+  "documentationUrl": "https://meepifiev.github.io/elora-sdk/",
+  "changelogUrl": "https://github.com/meepifiev/elora-sdk-yookassa/blob/main/CHANGELOG.md",
+  "license": "MIT",
+  "licensesUrl": "https://github.com/meepifiev/elora-sdk-yookassa/blob/main/LICENSE.md",
+  "keywords": [
+    "yookassa",
+    "payments",
+    "android",
+    "elorasdk"
+  ],
+  "dependencies": {}
+}
